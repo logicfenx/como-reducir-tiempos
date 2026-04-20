@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/como-reducir-tiempos",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a como-reducir-tiempos",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/como-reducir-tiempos.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://losnegocios.mx/reducir-tiempos-costos-industria-carnica/"
+    },
+    "homepage": "https://losnegocios.mx/reducir-tiempos-costos-industria-carnica/"
+}
